@@ -1,8 +1,8 @@
 # Digi2MacroOSC: MACRO for the Digitakt II
 
 **MACRO** is a macro-oscillator machine for the **Elektron Digitakt II** (OS 1.17). It is an elekloader mod on
-core-dt2 2.4: one machine (type 11) with five parameters (codes 275-279), a graphical model selector, and a DSP
-voice that runs 25 synthesis models and four DX7 patch banks.
+core-dt2 1.3 with machines-dt2: one machine (type 11) with five parameters (codes 275-279), a graphical model
+selector, and a DSP voice that runs 25 synthesis models and four DX7 patch banks.
 
 - **MODEL** picks the synthesis model (25 models, with a graphical selector in the knob drawer).
 - **HARM**, **TIMBRE**, **MORPH**, **MIX** shape the chosen model, as on the Plaits engine.
@@ -20,15 +20,16 @@ Digitakt UI 2.1.
 | | |
 |---|---|
 | Unit | Digitakt II, OS 1.17 |
-| Mods | **core-dt2 2.4** ([Digi2Core](https://github.com/gdeo607/Digi2Core), `elemods/core-2.4.elemod`) and this mod, `elemods/macro-0.4.0.elemod` |
-| elekloader | a build with `sharc_raw` support for the Digitakt II |
+| Mods | **core-dt2 1.3** (elekloader; the `core-dt2-1.3` branch of [gdeo607/elekloader](https://github.com/gdeo607/elekloader)), **machines-dt2 0.2** ([Digi2Core](https://github.com/gdeo607/Digi2Core)) and this mod, `elemods/macro-0.5.1.elemod` |
+| elekloader | the `dt2-stack` branch of [gdeo607/elekloader](https://github.com/gdeo607/elekloader): core 1.3, and the DSP memory kept below 0x200f5a74 |
 | Not with | `aio-plaits` (this mod conflicts with it) |
 
 Build the firmware from your own stock OS file:
 
 ```
 python -m elekloader.patch --stock Digitakt_II_OS1.17.syx \
-  --mod core-2.4.elemod --mod elemods/macro-0.4.0.elemod --out Digitakt_II_macro.syx
+  --mod core-1.3.elemod --mod machines-dt2-0.2.elemod \
+  --mod elemods/macro-0.5.1.elemod --out Digitakt_II_macro.syx
 ```
 
 Never share the resulting .syx: it contains Elektron's OS.
@@ -44,6 +45,11 @@ Never share the resulting .syx: it contains Elektron's OS.
 | `mod/plaits-48k-dsp.dko.json` | the built DSP object (DigiKit's machines/plaits, 48 kHz) |
 | `mod/sharc_raw.json` | adds the DSP object to core's voice table |
 | `elemods/` | the built mod |
+
+## Changes
+
+- **0.5.1**: on core-dt2 1.3 with machines-dt2 0.2, in place of core-dt2 2.4; the machine is 0.4.0's. Ran on a unit
+  with the same core additions (build M12A, 11 Nov 2026).
 
 ## Licence
 

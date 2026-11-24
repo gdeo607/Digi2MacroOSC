@@ -1,11 +1,11 @@
 {
  "id": "macro",
- "version": "0.4.0",
+ "version": "0.5.1",
  "license": "AGPL-3.0-or-later",
  "title": "Macro",
  "description": "MACRO, a macro-oscillator machine for the Digitakt II: 25 optimized synthesis models after Mutable Instruments' open-source Plaits (MIT) and four DX7 patch banks, with a graphical model selector. A machine mod on core-dt2: machine type 11, parameters 275-279, its knob drawer and its DSP voice routine. Experimental: DSP engine and track-count limits apply.",
  "category": "Sound",
- "author": "elekloader port; DSP from DigiKit (Em D) with Tyler Neely/spacejam's optimizations; synthesis code after Emilie Gillet's Plaits (MIT); UI after K\u00e1ri's 2.1",
+ "author": "elekloader port; DSP from DigiKit (Em D) with Tyler Neely/spacejam's optimizations; synthesis code after Emilie Gillet's Plaits (MIT); UI after Kári's 2.1",
  "device": "digitakt-mk2",
  "os": "1.17",
  "sources": [
@@ -125,10 +125,11 @@
  ],
  "sharc_raw": "sharc_raw.json",
  "requires": [
-  "core"
+  "core",
+  "machines-dt2"
  ],
  "resources": {
-  "core": "2.4",
+  "core": "1.3",
   "names": [
    "param:275",
    "param:276",

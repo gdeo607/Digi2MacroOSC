@@ -1,7 +1,7 @@
 {
  "elemod": 2,
  "id": "macro",
- "version": "0.4.0",
+ "version": "0.5.1",
  "title": "Macro",
  "description": "MACRO, a macro-oscillator machine for the Digitakt II: 25 optimized synthesis models after Mutable Instruments' open-source Plaits (MIT) and four DX7 patch banks, with a graphical model selector. A machine mod on core-dt2: machine type 11, parameters 275-279, its knob drawer and its DSP voice routine. Experimental: DSP engine and track-count limits apply.",
  "category": "Sound",
@@ -1489,7 +1489,7 @@
  ],
  "copied": [],
  "resources": {
-  "core": "2.4",
+  "core": "1.3",
   "names": [
    "param:275",
    "param:276",
@@ -1500,14 +1500,15 @@
   ]
  },
  "requires": [
-  "core"
+  "core",
+  "machines-dt2"
  ],
  "conflicts": [
   "aio-plaits"
  ],
  "build": {
   "sources": {
-   "machine.s": "73a889f29bae80cef375e2db2adcd1efae4bbc0815363993030dcb6f8289e5d4",
+   "machine.s": "93836d2c206bee199a1e315e85d8dfc7b61f2175116aca3e32ee99eafeeea17d",
    "model_fmt.s": "fb601761052e9a63e6c784ee081e804905b9a75e95b783ea7c1f233c1ee033a8",
    "randomize.s": "b300a7a7ed37b183bc0732eedaaf6752af4af9d2a5a9ac56e1491429f2ba402f",
    "dx7_text.s": "5b54b8273a00b4f4d3b3b971f08e6b8cd9eae7ad54efe870e1f294b54a96b3ad",
